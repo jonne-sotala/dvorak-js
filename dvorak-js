@@ -1,0 +1,65 @@
+// Dvorak JS
+// 2023-09-12 Jonne Sotala
+
+partial alphanumeric_keys
+xkb_symbols "dvorak-js" {
+    include "us(basic)"
+
+    name[Group1]= "Dvorak JS";
+
+    //  Key       Unmodified,    Shift,      AltGr,       Shift+AltGr
+    key <TLDE> {[ grave,         asciitilde                          ]};
+    key <AE01> {[ asciicircum,   7                                   ], type[Group1] = "FOUR_LEVEL_ALPHABETIC" };
+    key <AE02> {[ bracketleft,   5                                   ], type[Group1] = "FOUR_LEVEL_ALPHABETIC" };
+    key <AE03> {[ braceleft,     3                                   ], type[Group1] = "FOUR_LEVEL_ALPHABETIC" };
+    key <AE04> {[ parenleft,     1                                   ], type[Group1] = "FOUR_LEVEL_ALPHABETIC" };
+    key <AE05> {[ dollar,        9                                   ], type[Group1] = "FOUR_LEVEL_ALPHABETIC" };
+    key <AE06> {[ ampersand,     8                                   ], type[Group1] = "FOUR_LEVEL_ALPHABETIC" };
+    key <AE07> {[ parenright,    0                                   ], type[Group1] = "FOUR_LEVEL_ALPHABETIC" };
+    key <AE08> {[ braceright,    2                                   ], type[Group1] = "FOUR_LEVEL_ALPHABETIC" };
+    key <AE09> {[ bracketright,  4                                   ], type[Group1] = "FOUR_LEVEL_ALPHABETIC" };
+    key <AE10> {[ percent,       6                                   ], type[Group1] = "FOUR_LEVEL_ALPHABETIC" };
+    key <AE11> {[ backslash,     bar                                 ]};
+    key <AE12> {[ equal,         plus                                ]};
+
+    key <AD01> {[ semicolon,     colon,      adiaeresis,  Adiaeresis ]};
+    key <AD02> {[ comma,         less,       less,        less       ]};
+    key <AD03> {[ period,        greater,    greater,     greater    ]};
+    key <AD04> {[ p,             P,          quotedbl,    quotedbl   ]};
+    key <AD05> {[ y,             Y,          bar,         bar        ]};
+    key <AD06> {[ f,             F                                   ]};
+    key <AD07> {[ g,             G,          7,           7          ]};
+    key <AD08> {[ c,             C,          8,           8          ]};
+    key <AD09> {[ r,             R,          9,           9          ]};
+    key <AD10> {[ l,             L                                   ]};
+    key <AD11> {[ slash,         question                            ]};
+    key <AD12> {[ Return,        Return                              ]};
+
+    key <AC01> {[ a,             A,          exclam,      exclam     ]};
+    key <AC02> {[ o,             O,          minus,       minus      ]};
+    key <AC03> {[ e,             E,          plus,        plus       ]};
+    key <AC04> {[ u,             U,          equal,       equal      ]};
+    key <AC05> {[ i,             I,          numbersign,  numbersign ]};
+    key <AC06> {[ d,             D,           backslash,   backslash  ]};
+    key <AC07> {[ h,             H,          4,           4          ]};
+    key <AC08> {[ t,             T,          5,           5          ]};
+    key <AC09> {[ n,             N,          6,           6          ]};
+    key <AC10> {[ s,             S,          backslash,   backslash  ]};
+    key <AC11> {[ Control_R,     Control_R                           ]};
+    key <BKSL> {[ Return,        Return                              ]};
+
+    key <AB01> {[ apostrophe,    quotedbl,   odiaeresis,  Odiaeresis ]};
+    key <AB02> {[ q,             Q,          slash,       slash      ]};
+    key <AB03> {[ j,             J,          asterisk,    asterisk   ]};
+    key <AB04> {[ k,             K,          underscore,  underscore ]};
+    key <AB05> {[ x,             X,          at,          at         ]};
+    key <AB06> {[ b,             B                                   ]};
+    key <AB07> {[ m,             M,          1,           1          ]};
+    key <AB08> {[ w,             W,          2,           2          ]};
+    key <AB09> {[ v,             V,          3,           3          ]};
+    key <AB10> {[ z,             Z                                   ]};
+
+    // do NOT hardcode this switch; use lv3:ralt_switch option instead!
+    //include "level3(ralt_switch)"
+};
+
